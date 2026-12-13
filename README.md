@@ -1,3 +1,2 @@
 # Aman-Python-learning
-This is my first Git repository
-Author - Aman Shaikh("Yes")
+Hi I am Aman and Currently i am learning python and and Making the Projects using python
